@@ -32,3 +32,16 @@ A full-stack web application to track daily health metrics — including **steps
 1. Open a terminal:
    ```bash
    cd backend
+   ### Install dependencies:
+npm install
+Run backend server:
+npm start
+The API runs at: http://localhost:5000
+### 💻 Frontend Setup
+### Open another terminal:
+cd frontend
+### Install dependencies:
+npm install
+### Start the frontend:
+npm start
+The app runs at: http://localhost:3000
